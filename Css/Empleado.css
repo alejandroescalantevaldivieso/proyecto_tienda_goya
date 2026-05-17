@@ -1,0 +1,209 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+body{
+    background-color: #d6eaf8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.Ocultar{
+   display:none;
+    transition: all 1.5s ease-in-out;
+}
+.SeleccionarFila{
+    background-color:#dbeafe;
+}
+body h1{
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+/*
+*PANEL PARA DATOS DEL EMPLEADO
+*/
+.PDatosEmpleado{
+    margin:auto;
+    width:calc(80% - 40px);
+    height:30%;
+    margin-top: 15px;
+    border-radius: 20px;
+    background-color: #f8f9f9;
+    padding-left:20px;
+    padding-right:20px;
+    text-align: center;
+    align-content: center;
+}
+.PDatosEmpleado input{
+    width:20%;
+    height:13%;
+    font-size: 110%;
+    padding-left: 5px;
+    background-color:#f8f9f9 ;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #343d3f;
+}
+.PDatosEmpleado input:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+.PDatosEmpleado input:focus{
+    outline: none;
+}
+.PDatosEmpleado label{
+    font-size:110%;
+    margin-left: 10px;
+}
+#cbxTipoDocumento{
+    width:20%;
+    height:13%;
+    cursor:pointer;
+    font-size: 110%;
+}
+#cbxTipoDocumento:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+#cbxTipoDocumento:focus{
+    outline: none;
+}
+#dtFechaNacimientoE{
+    cursor:pointer;
+}
+#dtFechaNacimientoE:disabled{
+    opacity:0.5;
+    cursor: not-allowed;
+}
+/*
+*PANEL PARA BOTONES
+*/
+.PBoton{
+    margin:auto;
+    width:80%;
+    height:10%;
+    margin-top: 15px;
+    border-radius: 20px;
+    background-color: #f8f9f9;
+    align-content: center;
+    text-align: center;
+}
+.PBoton button{
+    width:15%;
+    height:48%;
+    font-size:110%;
+    border-radius: 10px;
+    margin-right: 10px;
+    border:none;
+    cursor:pointer;
+}
+.PBoton button:hover{
+    transform: scale(1.1);
+    transition: transform 0.1s ease-in-out;
+}
+button img{
+    vertical-align: middle;
+    margin-right: 5px;
+}
+button:disabled {
+    opacity: 0.5;              /* Lo hace más pálido */
+    cursor: not-allowed;       /* Icono de “prohibido” */
+   }
+#btnRegistrar{
+    background-color: #d4edda;
+    color: #155724;
+}
+#btnCancelar{
+    background-color: #f8d7da;
+    color: #721c24;
+}
+#btnModificar{
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+#btnEliminar{
+    background-color: #fff3cd;
+    color: #856404;
+}
+#btnEliminados{
+    background-color: #e2e3e5;
+    color: #383d41;
+}
+
+/*
+*PANEL PARA TABLAS
+*/
+.Tabla{
+    text-align: left;
+}
+.Tabla th{
+    padding-bottom: 10px;
+}
+/*PANEL DE EMPLEADO*/
+.PTablaEmpleado{
+    width:80%;
+    height:60%;
+    background-color:#f8f9f9;
+    margin:auto;
+    margin-top:15px;
+    border-radius: 20px;
+    padding-top: 20px;
+}
+.PTablaEmpleado input{
+    margin-left: 10%;
+    margin-bottom:30px;
+    width:20%;
+    height:8%;
+    border-radius: 20px;
+    padding-left: 10px;
+    font-size: 110%;
+}
+#btnBuscarEmpleado{
+    height:8%;
+    border:none;
+    cursor:pointer;
+    background-color: #f8f9f9;
+}
+#btnBuscarEmpleado img{
+    vertical-align: middle;
+}
+#tblEmpleado{
+    width:90%;
+    border-collapse: collapse;
+    margin:auto;
+    cursor:pointer;
+}
+
+/*PANEL DE EMPLEADO ELIMINADO*/
+.PTablaEmpleadoEliminado{
+    width:80%;
+    height:60%;
+    background-color:#f8f9f9;
+    margin:auto;
+    margin-top:15px;
+}
+.PTablaEmpleadoEliminado input{
+    margin-left: 10%;
+    margin-bottom:30px;
+    width:20%;
+    height:8%;
+    border-radius: 20px;
+    padding-left: 10px;
+    font-size: 110%;
+}
+#btnBuscarEmpleadoEliminado{
+    height:8%;
+    border:none;
+    cursor:pointer;
+    background-color: #f8f9f9;
+}
+#btnBuscarEmpleadoEliminado img{
+    vertical-align: middle;
+}
+
+#tblEmpleadoEliminado{
+    width:90%;
+    border-collapse: collapse;
+    margin:auto;
+    cursor:pointer;
+}

@@ -1,0 +1,238 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+body{
+    background-color:#d6eaf8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body h1{
+    text-align: center;
+}
+.Ocultar{
+    display:none;
+}
+.SeleccionarFila{
+    background-color: #dbeafe;
+}
+body button:hover{
+    transform: scale(1.2);
+    transition: all 0.4s ease-in-out;
+}
+body button{
+    margin-right: 20px;
+}
+body button:disabled{
+    opacity: 0.5;
+    cursor:not-allowed;
+}
+body input:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+body select:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;        
+}
+/*
+PANEL DE CONTROLES
+*/
+.PanelControl{
+    width:calc(50% - 40px);
+    height:30%;
+    background-color:#f8f9f9;
+    margin:auto;
+    border-radius: 30px;
+    padding:10px 20px;
+    text-align: center;
+    align-content: center;
+}
+.PanelControl input{
+    width:25%;
+    height:13%;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 1px solid #959a9b;
+    padding-left: 5px;
+    background-color: #f8f9f9;
+    font-size: 90%;
+}
+.PanelControl input:focus{
+    outline:none;
+}
+#txtCodigoU{
+    width:10%;
+}
+#txtCodigoE{
+    width:10%;
+}
+#txtNombreE{
+     width:20%;
+}
+#txtNumeroDocumentoE{
+     width:20%;
+}
+#txtCodigoR{
+    width:10%
+}
+
+.PanelControl select{
+    width:25%;
+    height:13%;
+    border-radius: 10px;
+    cursor:pointer;
+    margin-top: 15px;
+    background-color: #f8f9f9;
+    font-size: 100%;
+}
+.PanelControl select:focus{
+    outline:none;
+}
+.PanelControl label{
+    font-size:110%;
+    margin-left: 10px;
+}
+.PanelControl button{
+    width:27%;
+    height:13%;
+    border-radius: 10px;
+    cursor:pointer;
+    border:none;
+    background-color: #D7BDE2;
+    font-size: 90%;    
+}
+.PanelControl button img{
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+/*PANEL DE DATOS DEL EMPLEADO*/
+.PanelDatosEmpleado{
+    width:35%;
+    height:25%;
+    background-color: #F5F5F5;   
+    position: fixed;
+    z-index: 9999;
+    top: 200px;
+    left: 60%;
+    padding:10px 20px;
+    border-radius: 30px;
+    border: 1px solid black;
+    overflow: hidden;   
+}
+.ContenidoInternoPDE{
+    overflow-y: auto;
+    max-height: 100%;     
+}
+.PanelDatosEmpleado button{
+    width:180px;;
+    height:35px;
+    border-radius: 10px;
+    cursor:pointer;
+    margin-bottom: 10px;
+    border:none;
+    font-size: 100%;
+    background-color: #d4edda;
+    color: #155724;
+}
+.PanelDatosEmpleado button img{
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.PanelDatosEmpleado input{
+    width:230px;;
+    height:35px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 1px solid #959a9b;
+    padding-left: 5px;
+    margin-right: 5px;
+    margin-bottom: 15px;
+}
+.PanelDatosEmpleado input:focus{
+    outline:none;
+}
+
+/*
+PANEL DE BOTONES
+*/
+.PanelBoton{
+    width:calc(50% - 40px);
+    height:10%;
+    background-color:#f8f9f9;
+    margin:auto;
+    border-radius: 30px;
+    padding:10px 20px;
+    margin-top: 10px;
+    text-align: center;
+    align-content: center;
+
+}
+.PanelBoton button{
+    width:25%;
+    height:39%;
+    border-radius: 10px;
+    cursor:pointer;
+    margin-bottom: 10px;
+    border:none;
+    font-size: 110%;
+}
+.PanelBoton button img{
+    vertical-align: middle;
+    margin-right: 5px;
+}
+#btnRegistrar{
+    background-color: #d4edda;
+    color: #155724;
+}
+#btnCancelar{
+    background-color: #f8d7da;
+    color: #721c24;
+}
+#btnModificar{
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+#btnEliminar{
+    background-color: #fff3cd;
+    color: #856404;
+}
+#btnEliminados{
+    background-color: #e2e3e5;
+    color: #383d41;
+}
+/*
+PANEL DE TABLAS
+*/
+.Tabla{
+    margin-top: 20px;
+    width:100%;
+    border-collapse: collapse;
+    text-align: left;
+    cursor:pointer;    
+}
+/*TABLA USUARIO*/
+.PanelTablaUsuario{
+    width:calc(50% - 40px);
+    height:45%;
+    background-color:#f8f9f9;
+    margin:auto;
+    border-radius: 30px;
+    padding:10px 20px;
+    margin-top: 10px;
+}
+
+
+/*TABLA USUARIO ELIMINADO*/
+.PanelTablaUsuarioEliminado{
+    width:calc(50% - 40px);
+    height:45%;
+    background-color:#f8f9f9;
+    margin:auto;
+    border-radius: 30px;
+    padding:10px 20px;
+    margin-top: 10px;
+}
+.PanelTablaUsuarioEliminado h1{
+    margin-bottom: 15px;
+}

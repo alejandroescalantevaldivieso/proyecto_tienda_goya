@@ -1,0 +1,92 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    width: 80vw;
+    height: 80vh;
+    margin: 0 auto;
+    background-image: url('../Imagen/Fondo/logo1.png'); /* Fondo principal */
+    background-size: cover;       /* Hace que la imagen ocupe todo el espacio */
+    background-repeat: no-repeat; /* Evita que se repita */
+    background-position: center;  /* Centra la imagen */
+}
+
+
+
+.PanelLogin{
+    width: 600px;
+    height: 400px;
+    border: 2px solid black;
+    margin: 0px auto;
+    margin-top: 150px;
+    background-color: #F6D794;
+    border-radius: 30px;
+    border:none;
+}
+
+.PanelLogin > .Logo{
+    width: calc(200px - 1px);
+    height: 400px;
+    border-right: 1px solid black;
+    float: left;
+    text-align: center;
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    border:none;
+}
+
+.PanelLogin > .Login {
+    float: right;
+    width: 400px;
+    text-align: center;
+}
+.PanelLogin > .Logo > img{
+    width: 190px;
+    height: 190px;
+    margin: 0px auto;
+    margin-top: 30px;
+}
+.PanelLogin > .Logo > h1{
+    width: 200px;
+    font-size: 30px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+input{
+    width: 50%;
+    height: 40px;
+    margin-top: 20px;
+    border-radius: 10px;
+    padding-left: 5px;
+    border:none;
+    font-size:100%;
+}
+input:focus{
+    outline:none;
+}
+
+#btnIniciar{
+    width: 50%;
+    height: 50px;
+    margin-top: 50px;
+    cursor: pointer;
+    border-radius: 10px;
+    border:none;
+    font-size:100%;
+}
+#btnIniciar:hover{
+    transform: scale(1.2);
+    transition: all 0.4s ease-in-out;
+}
+.PanelLogin > .Login > h1{
+    width: 400px;
+    margin-top: 90px;
+}
+
+
+
+

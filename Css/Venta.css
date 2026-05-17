@@ -1,0 +1,456 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+body{
+    background-color:#d6eaf8 ;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.PanelPadre{
+    width:60vw;
+    min-height:calc(100vh - 42px);
+    margin:auto;
+    padding:20px;
+    border-radius: 20px;
+    background-color: #fdfefe;
+}
+.PanelCliente{
+    margin-top: 15px;
+    float: left;
+    width:28vw;
+    min-height:420px;
+    border-radius: 20px;
+    overflow-y: auto;
+    background-color:#f8f9f9 ;
+}
+.PanelVenta{
+    margin-top:15px;
+    float: right;
+    width:28vw;
+    min-height:420px;
+    border-radius: 20px;
+    background-color:#f8f9f9 ;
+}
+.PanelProducto{
+    margin-top: 450px;
+    width:60vw;
+    min-height: 400px;
+    border-radius: 20px;
+    overflow-y: auto;
+    background-color:#f8f9f9 ;
+}
+.PanelResumenVenta{
+    margin-top: 20px;
+    width: 50%;
+    height:400px;
+    border-radius: 20px;
+    background-color:#d6eaf8;
+    padding:20px;
+}
+
+.PanelPadre > h1{
+    width:60vw;
+    height:calc(50px - 6px);
+    border-bottom: 1px solid black;
+    text-align: center;
+    margin-top: 5px;
+}
+.PanelCliente > h2{
+    margin: 5px 10px;
+    Padding:0px 10px;
+    border-bottom: 2px solid #3498db ;
+    text-align: center;
+}
+.PanelVenta > h2{
+    margin: 5px 10px;
+    padding: 0px 10px;
+    border-bottom: 2px solid #3498db ;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.PanelProducto > h2{
+    margin: 5px 10px;
+    padding: 0px 10px;
+    border-bottom: 1px solid black;
+    text-align: center;
+}
+.PanelResumenVenta > h2{
+    margin: 5px 10px;
+    text-align: center;
+    border-bottom: 1px solid black;
+}
+/*==============*/
+#lbTipoVenta{
+    margin-left: 10px;
+    font-size:20px;
+}
+/*==============*/
+#rContado{
+    margin: 10px 0px;
+    margin-left: 10px;
+    cursor:pointer;
+}
+label[for="rContado"]{
+    font-size:20px;
+    cursor:pointer;
+}
+#rCredito{
+    margin:10px 0px;
+    margin-left: 10px;
+    cursor:pointer;
+}
+label[for="rCredito"]{
+    font-size:20px;
+    cursor:pointer;
+}
+/*==============*/
+
+/*CLASE PARA OCULTAR ELEMENTOS*/
+.Ocultar{
+    display:none;
+}
+
+/*PANEL DE BUSCAR CLIENTE*/
+.PanelBuscarCliente{
+    width:26vw;
+    height:60px;
+    margin:auto;
+    background-color:#f8f9f9;
+    margin-top:15px;
+    margin-bottom: 10px;
+}
+#txtBuscarCliente{
+    width:18vw;
+    height:30px;
+    border-radius: 5px;
+    font-size:18px;
+    line-height: 25px;
+    background-color:#ebf5fb;
+    border:1px solid #d7dbdd;
+}
+label[for="txtBuscarCliente"]{
+    font-size:22px;
+    color:#797d7f;
+}
+#txtBuscarCliente:hover{
+    border:2px solid #d7dbdd;
+}
+#txtBuscarCliente:focus{
+    outline:none;
+}
+#btnBuscarCliente{
+    width:100px;
+    height:30px;
+    border-radius: 5px;
+    border:none;
+    background-color:#ab47bc;
+    color: #fafafa;
+    font-weight:bold;
+    font-size:16px;
+    cursor:pointer;
+}
+
+
+/*==============*/
+
+.PanelDatosCliente{
+    width:25vw;
+    min-height: 170px;
+    border-radius: 20px;
+    border-left: 5px solid #66FF00;
+    margin:auto;
+    margin-top: 7px;
+    padding-left:10px;
+    padding-top:10px;
+    padding-bottom: 5px;
+    background-color:#ebf5fb;
+}
+
+/*INFORMACION DEL CLIENTE*/
+#txtCodigoC{
+    margin-top: 10px;
+    width: 180px;
+    height: 18px;
+    font-size:14px;
+    border:none;
+    background-color:#ebf5fb;   
+}
+label[for="txtCodigoC"]{
+    font-size:15px;
+    font-weight: bold;
+}
+
+#txtNombreC{
+    margin-top: 10px;
+    width: 80%;
+    height: 18px;
+    font-size:14px;
+    border:none;
+    background-color:#ebf5fb;   
+}
+label[for="txtNombreC"]{
+    font-size:15px;
+    font-weight: bold;
+}
+
+#txtDocumentoC{
+    margin-top: 8px;
+    width: 100px;
+    height: 18px;
+    font-size:14px;
+    border:none;
+    background-color:#ebf5fb;
+}
+label[for="txtDocumentoC"]{
+    font-size:15px;
+    font-weight: bold;
+}
+
+#txtTelefonoC{
+    margin-top: 8px;
+    width:100px;
+    height:18px;
+    font-size:14px;
+    border: none;
+    background-color:#ebf5fb;
+}
+label[for="txtTelefonoC"]{
+    font-size:15px;
+    font-weight: bold;
+}
+
+#txtDireccionC{
+    margin-top: 8px;
+    width:300px;
+    height:18px;
+    font-size:14px;
+    border: none;
+    background-color:#ebf5fb;
+}
+label[for="txtDireccionC"]{
+    font-size:15px;
+    font-weight: bold;
+}
+
+#txtLimiteCredito{
+    margin-top: 8px;
+    width:100px;
+    height:18px;
+    font-size:14px;
+    color:#5dade2 ;
+    font-weight: bold;
+    border:none;
+    background-color:#ebf5fb;
+}
+label[for="txtLimiteCredito"]{
+    font-size:15px;
+    font-weight: bold;
+}
+
+#txtCreditoDisponible{
+    margin-top: 8px;
+    width:100px;
+    height:18px;
+    font-size:14px;
+    color: #58d68d;
+    font-weight: bold;
+    border:none;
+    background-color:#ebf5fb;
+}
+label[for="txtCreditoDisponible"]{
+    font-size:15px;
+    font-weight: bold;
+}
+/*==============*/
+
+/*INFORMACION DE VENTA*/
+#txtCodigoVenta{
+    margin-top: 5px;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    width:26vw;
+    height:37px;
+    line-height: 37px;
+    font-size: 18px;
+    text-indent: 14px;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid #2980b9;
+}
+label[for="txtCodigoVenta"]{
+    margin-left:15px;
+    color:#797d7f;
+    font-size: 18px;
+
+}
+
+#txtFechaVenta{
+    margin-top: 5px;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    width:26vw;
+    height:37px;
+    line-height: 37px;
+    font-size: 18px;
+    text-indent: 14px;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid #2980b9;
+}
+label[for="txtFechaVenta"]{
+    margin-left:15px;
+    color:#797d7f;
+    font-size: 18px;
+}
+#txtUsuarioCodigo{
+    margin-top: 5px;
+    margin-left: 15px;
+    width:26vw;
+    height:37px;
+    line-height: 37px;
+    font-size: 18px;
+    text-indent: 14px;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid #2980b9;
+}
+label[for="txtUsuarioCodigo"]{
+    margin-left:15px;
+    color:#797d7f;
+    font-size: 18px;
+}
+
+/*TABLA DE PRODUCTO*/
+#tblProducto {
+    border-collapse: collapse;
+    margin: auto;
+    width: 80%;
+
+}
+th,td{
+    padding: 8px 10px;
+    text-align: left;
+}
+#tblProducto input[type="number"]{
+    width:50%;
+    background-color:#f8f9f9 ;
+    border:1px solid #b3b6b7 ;
+    height: 30px;
+    line-height: 30px;
+    border-radius: 5px;
+}
+#tblProducto input[type="number"]:focus{
+    border:2px solid #b3b6b7 ;
+    outline:none;
+}
+
+#tblProducto button{
+    border:none;
+    cursor:pointer;
+    background-color:#f8f9f9;
+}
+#tblProducto button:hover{
+    transform: scale(1.20);
+    transition: 0.3s;
+}
+
+/*PANEL PARA BUSCAR PRODUCTO*/
+.PanelBuscarProducto{
+    width:80%;
+    height:100px;
+    margin:auto;
+    margin-top:10px;
+    margin-bottom:10px;
+}
+
+#txtBuscarProducto{
+    width:84%;
+    height:35px;
+    margin-top: 12px;
+    border:1px solid #b3b6b7 ;
+    background-color:white;
+    font-size:18px;
+    border-radius: 5px;
+}
+label[for="txtBuscarProducto"]{
+    font-size:20px;
+}
+#txtBuscarProducto:focus{
+    outline: none;
+}
+#txtBuscarProducto:hover{
+    border:2px solid #b3b6b7 ;
+    transform: scale(1.02);
+    transition: .2s;
+}
+
+#btnAgregarProducto{
+    width:13%;
+    height:35px;
+    border:none;
+    border-radius: 5px;
+    background-color: #7cb342;
+    color: white;
+    font-weight: bold;
+    font-size:15px;
+    cursor:pointer;
+}
+
+/*RESUMEN DE VENTA*/
+#lbTotal{
+    margin-top:20px;
+    font-size:20px;
+    font-weight: bold;
+}
+#txtTotal{
+    margin-top:20px;
+    width: 120px;
+    height: 30px;
+    font-size:18px;
+    background-color:#d6eaf8;    
+    border:none;   
+}
+label[for="txtTotal"]{
+    margin-top:20px;
+    margin-left:50%;
+    font-size:25px;
+    font-weight: bold;
+}
+.GrupoBotonesResumenVenta{
+    margin-top:15%;
+    height:40%;
+    padding:0;
+    display: flex; /* Habilita Flexbox para el contenedor de los botones */
+    gap: 15px;     /* Espacio entre los botones (más moderno que margin-right) */
+    justify-content: center; /* Opcional: Centra el grupo de botones en el contenedor padre */
+    align-items: center;
+}
+#btnProcesarVenta, #btnLimpiar, #btnCancelar{
+    width:135px;
+    height:110px;
+    border-radius: 10px;
+    color:white;
+    font-size:18px;
+    font-weight: bold;
+    vertical-align: top;          /* Alinea correctamente en línea con otros elementos */
+    cursor:pointer;
+    border:none;
+    display: flex;
+    flex-direction: column; /* Apila el icono y el texto verticalmente */
+    align-items: center;    /* Centra horizontalmente el contenido (icono y texto) */
+    justify-content: center; /* Centra verticalmente el contenido dentro del botón */
+    text-align: center;  
+
+    /* ----------------------------------------------------------- */
+}
+#btnProcesarVenta{
+    background-color:#00FF99;
+}
+#btnLimpiar{
+    background-color:#FF33FF;
+}
+#btnCancelar{
+    background-color:#FF0000;
+}
+

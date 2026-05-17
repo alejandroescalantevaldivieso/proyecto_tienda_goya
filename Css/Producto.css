@@ -1,0 +1,184 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+body{
+    background-color: #d6eaf8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body h1{
+    text-align: center;
+}
+.Ocultar{
+    display:none;
+}
+.SeleccionarFila{
+    background-color: #dbeafe;
+}
+
+/*
+=========================
+PANEL DE CONTROLES
+=========================
+*/
+.PControl{
+    width:calc(60% - 40px);
+    height:25%;
+    margin:auto;
+    border-radius: 30px;
+    background-color: #f8f9f9;
+    padding:20px 20px;
+    text-align: center;
+    align-content: center;
+}
+.PControl input{
+    width:20%;
+    height:15%;
+    border-radius:10px;
+    border: 1px solid #959a9b;
+    margin-bottom: 15px;
+    padding-left: 5px;
+    background-color: #f8f9f9;
+}
+.PControl select{
+    width:20%;
+    height:15%;
+    border-radius:10px;
+    border: 1px solid #959a9b;
+    margin-bottom: 15px;
+    padding-left: 5px;
+    background-color: #f8f9f9;
+}
+.PControl input:focus,
+.PControl select:focus{
+    outline:none;
+}
+.PControl input:disabled{
+    opacity: 0.5;
+    cursor:not-allowed;
+}
+.PControl label{
+    font-size: 110%;
+    margin-left: 10px;
+}
+
+/*
+=========================
+PANEL DE BOTONES
+=========================
+*/
+.PBoton{
+    width:calc(60% - 40px);
+    height:10%;
+    margin:auto;
+    border-radius: 30px;
+    background-color: #f8f9f9;
+    padding:20px 20px;
+    margin-top: 15px;
+    text-align: center;
+    align-content: center;
+}
+.PBoton button{
+    width:15%;
+    height:50%;
+    border-radius: 10px;
+    border:none;
+    margin-right: 20px;
+    cursor:pointer;
+}
+.PBoton button:hover{
+    transform: scale(1.2);
+    transition: all 0.4s ease-in-out;
+}
+.PBoton button:disabled{
+    opacity: 0.5;
+    cursor:not-allowed;
+}
+.PBoton button img{
+    vertical-align: middle;
+    margin-right: 10px;
+}
+#btnRegistrar{
+    background-color: #d4edda;
+    color: #155724;
+}
+#btnCancelar{
+    background-color: #f8d7da;
+    color: #721c24;
+}
+#btnModificar{
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+#btnEliminar{
+    background-color: #fff3cd;
+    color: #856404;
+}
+#btnEliminados{
+    background-color: #e2e3e5;
+    color: #383d41;
+}
+
+/*
+=========================
+PANELES DE TABLAS
+=========================
+*/
+.Tabla{
+    width:90%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    cursor:pointer;
+}
+.Tabla thead{
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+/*PANEL PRODUCTO*/
+.PTablaProducto{
+    width:calc(60% - 40px);
+    height:40%;
+    margin:auto;
+    border-radius: 30px;
+    background-color: #f8f9f9;
+    padding:20px 20px;
+    margin-top: 15px;
+    text-align: left;
+}
+.PTablaProducto input{
+    width: 30%;
+    height: 30px;
+    margin-bottom: 10px;
+    margin-right: 20px;
+    margin-top:20px;
+    border-radius: 10px;
+    padding-left: 10px;
+    border: 1px solid #999;
+}
+.PTablaProducto input:focus{
+    outline:none;
+}
+/*PANEL PRODUCTO ELIMINADO*/
+.PTablaProductoEliminado{
+    width:calc(60% - 40px);
+    height:40%;
+    margin:auto;
+    border-radius: 30px;
+    background-color: #f8f9f9;
+    padding:20px 20px;
+    margin-top: 15px;
+}
+.PTablaProductoEliminado input{
+    width: 30%;
+    height: 30px;
+    margin-bottom: 10px;
+    margin-right: 20px;
+    margin-top:20px;
+    border-radius: 10px;
+    padding-left: 10px;
+    border: 1px solid #999;
+}
+.PTablaProductoEliminado input:focus{
+    outline:none;
+}

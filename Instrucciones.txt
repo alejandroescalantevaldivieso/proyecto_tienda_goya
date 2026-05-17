@@ -1,0 +1,4 @@
+- la pagina web, trabaja con SQL Server
+- Se debe instalar los drivers de SQL Server en xamp 
+- La versión de php que usa xamp debe ser menor a 7.3
+

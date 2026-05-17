@@ -1,0 +1,303 @@
+*{
+    padding:0px;
+    margin: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color:#d6eaf8 ;
+}
+/*CLASE PARA OCULTAR ELEMENTOS*/
+.Ocultar{
+    display:none;
+}
+/*CLASE PARA SELECCIONAR FILA*/
+.SeleccionarFila{
+    background-color:#b3e5fc;
+}
+/*PANEL GENERAL*/
+.PanelGeneral{
+    width:70%;
+    min-height: 90%;
+    border:1px solid black;
+    border-radius: 20px;
+    margin:auto;
+    background-color: white;
+    padding:10px 30px;
+}
+.PanelGeneral >h2{
+    text-align: center;
+    margin-bottom: 10px;
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+}
+/*PANEL DEL CLIENTE*/
+.PanelCliente{
+    margin-top: 15px;
+    float: left;
+    width:44%;
+    min-height:40%;
+    border-radius: 20px;
+    overflow-y: auto;
+    background-color:#f8f9f9;
+}
+.PanelCliente > h2{
+    margin: 10px 20px;
+    border-bottom: 2px solid #3498db ;
+    text-align: center;
+}
+.PanelCliente >label{
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+#rParte{
+    cursor:pointer;
+}
+label[for="rParte"]{
+    margin-left: 30px;
+    cursor:pointer;
+}
+#rCompleto{
+    cursor:pointer;
+}
+label[for="rCompleto"]{
+    margin-left: 20px;
+    cursor:pointer;
+}
+/*PANEL DE BUSCAR CLIENTE*/
+.PanelBuscarCliente{
+    width:90%;
+    height:8%;
+    margin:auto;
+    margin-top: 18px;
+}
+.PanelBuscarCliente >label{
+    font-size: 18px;
+}
+#txtBuscarCliente{
+    width:70%;
+    height:40%;
+    margin-top:8px;
+    background-color:#f8f9f9;
+    border-radius: 5px;
+    border: 1px solid #cacfd2;
+    font-size: 18px;
+}
+#txtBuscarCliente:focus{
+    outline: none;
+}
+#btnBuscarCliente{
+    width:20%;
+    height:40%;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor:pointer;
+    border: 1px solid #cacfd2;
+    background-color: #ba68c8;
+    color:white;
+}
+/*PANEL PARA MOSTRAR DATOS DEL CLIENTE*/
+.PanelMostrarDatosCiente{
+    width:85%;
+    height:22%;
+    margin:auto;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 50px;
+    border-left:10px solid #00FF00;
+    background-color: #ebf5fb;
+    padding:15px;
+}
+.PanelMostrarDatosCiente label{
+    font-size: 120%;
+    margin-left: 10px;
+}
+.PanelMostrarDatosCiente input{
+    width:35%;
+    height:14%;
+    font-size: 120%;
+    color: #808b96;
+    background-color:#ebf5fb;
+    border:none;
+    margin-bottom: 4px;
+}
+#txtTelefonoC{
+    width:25%;
+}
+#txtDocumentoC{
+    width:25%;
+}
+#txtDireccionC{
+    width:60%;
+}
+#txtLimiteCredito{
+    color:#0033FF;
+    font-weight: bold;
+}
+#txtCreditoDisponible{
+    color:#00CC00;
+    font-weight: bold;
+
+}
+
+/*PANEL PARA PAGAR POR PARTES*/
+.PanelPagar{
+    margin-top:15px;
+    width:53%;
+    height:48%;
+    float:right;
+    border-radius: 15px;
+    background-color:#f8f9f9;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.PanelPagar h2{
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-bottom:2px solid #3498db;
+}
+/*P1PanelPagar*/
+.P1PanelPagar{
+    margin:auto;
+    margin-top:15px;
+    width:90%;
+    height:47%;
+    padding:10px;
+}
+
+.P1PanelPagar input{
+    width:20%;
+    height: 15%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color:#f8f9f9;
+    border:1px solid #808b96;
+    border-radius: 5px;
+    padding-left: 5px;
+}
+.P1PanelPagar input:focus{
+    outline: none;
+}
+.P1PanelPagar label{
+    font-size: 110%;
+}
+#txaObservaciones{
+    width:60%;
+    height: 40%;
+    background-color:#f8f9f9;
+    border-radius: 5px;
+}
+label[for="txaObservaciones"]{
+    align-content: center;
+}
+#cbxMetodoPago{
+    width:25%;
+    height: 15%;
+    cursor:pointer;
+    border-radius: 5px;
+    background-color:#f8f9f9;
+}
+#cbxMetodoPago:focus{
+    outline: none;
+}
+/*P2PanelPagar*/
+.P2PanelPagar{
+    margin:auto;
+    margin-top: 10%;
+    width:98%;
+    height:15%;
+    align-content: center;
+}
+#btnPagarCompleto,
+#btnPagarParte{
+    width:25%;
+    height: 55%;
+    cursor:pointer;
+    background-color: #ba68c8;
+    color:white;
+    font-weight: bold;
+    font-size: 90%;
+    align-content: center;
+    margin-left: 10px;
+    border-radius: 10px;
+    border:none;
+}
+/*P1P2PanelPagar*/
+.P1P2PanelPagar{
+    float: right;
+    width:44%;
+    text-align: right;
+}
+#txtTotalPagar{
+    width:38%;
+    height: 42%;
+    font-size:110%;
+    background-color:#f8f9f9;
+    border:none;
+    color:#e74c3c;
+    font-weight: bold;
+}
+#txtTotalPagar:focus{
+    outline: none;
+}
+label[for="txtTotalPagar"]{
+    font-size:110%;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*PANEL PARA MOSTRAR COMPRAS DEL CLIENTE*/
+.PanelVentas{
+    margin: auto;
+    margin-top:38%;
+    width:95%;
+    min-height:32%;
+    border-radius: 20px;
+    background-color:#f8f9f9 ;
+}
+.PanelVentas > h2{
+    margin: 10px 10px;
+    border-bottom: 2px solid #3498db ;
+    text-align: center;
+}
+/*TABLA PARA MOSTAR LAS COMPRAR DEL CLIENTE*/
+#tblCuentaPorPagar{
+    border-collapse: collapse;
+    width:95%;
+    margin:auto;
+    margin-top: 20px;
+    text-align: left;
+    margin-bottom: 10px;
+}
+#tblCuentaPorPagar th{
+}
+#tblCuentaPorPagar td{
+    padding:8px 0px;
+
+}
+#tblCuentaPorPagar tbody tr{
+    cursor:pointer;
+}

@@ -1,0 +1,252 @@
+/* ESTILO GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #d6eaf8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* PANEL PADRE */
+.PanelPadre {
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: #fdfefe;
+}
+
+.PanelPadre > h1 {
+    width: 100%;
+    border-bottom: 1px solid black;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* PANEL PROVEEDOR */
+.PanelProveedor {
+    width: 48%;
+    float: left;
+    background-color: #f8f9f9;
+    padding: 15px;
+    border-radius: 20px;
+    min-height: 200px;
+    margin-bottom: 15px;
+}
+
+.PanelProveedor > h2 {
+    text-align: center;
+    border-bottom: 1px solid #3498db;
+    margin-bottom: 10px;
+}
+
+#cbxProveedor {
+    width: 60%;
+    height: 35px;
+    margin-top: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    padding-left: 10px;
+    cursor:pointer;
+    background-color: #f8f9f9;
+}
+#cbxProveedor:focus{
+    outline:none
+}
+
+#txtCodigoProveedor {
+    margin-top: 10px;
+    width: 20%;
+    height: 35px;
+    font-size: 90%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding-left: 10px;
+    background-color: #f8f9f9;
+}
+#txtCodigoProveedor:focus{
+    outline:none;
+}
+/* PANEL COMPRA */
+.PanelCompra {
+    width: 48%;
+    float: right;
+    background-color: #f8f9f9;
+    padding: 15px;
+    border-radius: 20px;
+    min-height: 200px;
+    margin-bottom: 15px;
+}
+
+.PanelCompra > h2 {
+    text-align: center;
+    border-bottom: 1px solid #3498db;
+    margin-bottom: 10px;
+}
+
+.PanelCompra input {
+    width: 90%;
+    height: 35px;
+    font-size: 16px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f8f9f9;
+}
+.PanelCompra input:focus{
+    outline:none;
+}
+
+/* PANEL PRODUCTO */
+.PanelProducto {
+    clear: both;
+    width: 100%;
+    height:50%;
+    background-color: #f8f9f9;
+    padding: 15px;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.PanelProducto > h2 {
+    text-align: center;
+    border-bottom: 1px solid #3498db;
+    margin-bottom: 30px;
+}
+
+.PanelBuscarProducto {
+    width: 100%;
+    margin-bottom: 40px; 
+}
+
+#txtBuscarProducto {
+    width: 60%;
+    height: 35px;
+    font-size: 16px;
+    padding-left: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#btnAgregarProducto {
+    width: 20%;
+    height: 35px;
+    font-size: 16px;
+    border: none;
+    background-color: #d4edda;
+    color: black;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+#btnAgregarProducto:hover {
+    transform: scale(1.2);
+    transition: all 0.4s ease-in-out;
+}
+
+/* TABLA PRODUCTOS */
+#tblProducto {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border:none;
+    text-align: left;
+}
+
+
+#tblProducto input[type="number"] {
+    width: 80%;
+    height: 30px;
+    border-radius: 5px;
+    padding-left: 5px;
+    border: 1px solid #bbb;
+    background-color: #f8f9f9;
+}
+#tblProducto input[type="number"]:focus{
+    outline:none;
+}
+
+
+#tblProducto button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+#tblProducto button:hover {
+    transform: scale(1.2);
+    transition: 0.3s;
+}
+
+/* PANEL RESUMEN COMPRA */
+.PanelResumenCompra {
+    width: 100%;
+    background-color: #f8f9f9;
+    padding: 15px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.PanelResumenCompra > h2 {
+    text-align: center;
+    border-bottom: 1px solid #3498db;
+    margin-bottom: 10px;
+}
+
+#txtTotal {
+    width: 120px;
+    height: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    background-color: #f8f9f9;
+    border: none;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.GrupoBotonesResumenCompra {
+    margin-top: 20px;    
+    width:80%;    
+    margin:auto;
+}
+
+.GrupoBotonesResumenCompra button {
+    width: 135px;
+    height: 80px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;      
+    cursor: pointer;
+    margin-right: 10px;
+}
+.GrupoBotonesResumenCompra button:hover{
+    transform: scale(1.1);
+    transition: all 0.4s ease-in-out;    
+}
+.GrupoBotonesResumenCompra button img{
+    vertical-align: middle;
+}
+#btnProcesarCompra {
+    background-color: #00c853;
+}
+
+#btnLimpiar {
+    background-color: #9c27b0;
+}
+
+#btnCancelar {
+    background-color: #e53935;
+}
+
+
